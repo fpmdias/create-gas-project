@@ -1,0 +1,27 @@
+{
+  "name": "podcast-sync",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "clean": "rm -rf dist",
+    "build": "npm run clean && tsc && find src -name '*.html' -exec sh -c 'mkdir -p \"dist/$(dirname \"${1#src/}\")\" && cp \"$1\" \"dist/${1#src/}\"' _ {} \\; && cp appsscript.json dist/ && cp -r src/libs dist/",
+    "push": "npm run build && clasp push",
+    "pull": "clasp pull && cp dist/appsscript.json .",
+    "update": "npx npm-check-updates -u && npm install"
+  },
+  "keywords": [],
+  "author": "Felipe Pimentel Machado Dias",
+  "license": "ISC",
+  "devDependencies": {
+    "@google/clasp": "^3.2.0",
+    "@types/google-apps-script": "^2.0.8",
+    "@types/google-apps-script-oauth2": "^38.0.4",
+    "@types/luxon": "^3.7.1",
+    "@types/node": "^25.3.2",
+    "gas-db": "^0.0.1",
+    "luxon": "^3.5.0",
+    "npm-check-updates": "^19.6.2",
+    "typescript": "^5.9.3"
+  }
+}

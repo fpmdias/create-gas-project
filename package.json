@@ -1,0 +1,20 @@
+{
+  "name": "create-gas-project",
+  "version": "1.0.0",
+  "bin": {
+    "create-gas-project": "./bin/index.js"
+  },
+  "type": "module",
+  "scripts": {
+    "start": "node ./bin/index.js"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "fs-extra": "^11.2.0",
+    "inquirer": "^9.2.7",
+    "ora": "^8.0.1"
+  },
+  "devDependencies": {
+    "cpy-cli": "^7.0.0"
+  }
+}

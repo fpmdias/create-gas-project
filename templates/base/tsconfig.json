@@ -1,0 +1,29 @@
+{
+  "compilerOptions": {
+    "noResolve": false,
+    "target": "ES2020",
+    "lib": ["ES2020"],
+    "strict": true,
+    "outDir": "dist",
+    "rootDir": "src",
+    "preserveConstEnums": true,
+    "module": "None",
+    "typeRoots": [
+      "./node_modules/@types",
+      "./src/libs/types"
+    ],
+    "types": [
+      "google-apps-script",
+      "google-apps-script-oauth2",
+      "luxon",
+      "GeminiWithFiles"
+    ]
+  },
+  "include": [
+    "src/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules",
+    "dist"
+  ]
+}
